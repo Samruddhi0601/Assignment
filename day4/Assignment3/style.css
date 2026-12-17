@@ -1,0 +1,225 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    background-color: #15365b !important;
+}
+
+.navbar-brand {
+    font-size: 22px;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 15px;
+}
+
+.nav-link:hover {
+    color: orange !important;
+}
+
+/* College Logo */
+
+.college-logo {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    margin-right: 10px;
+}
+
+/* Welcome Section */
+
+.hero {
+    height: 450px;
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.65),
+        rgba(0, 0, 0, 0.65)),
+        url("images/photo-1562774053-701939374585.avif");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 700px;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.hero .btn {
+    padding: 12px 25px;
+    font-weight: bold;
+}
+
+/* Courses Section */
+
+.courses-section {
+    padding: 60px 0;
+    background-color: #f4f7fc;
+}
+
+.courses-section h2 {
+    color: #15365b;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.courses-section p {
+    color: #666;
+}
+
+.course-card {
+    border: none;
+    border-bottom: 4px solid #ffc107;
+    border-radius: 8px;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+
+    height: 100%;
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.course-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.course-card h5 {
+    color: #15365b;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.course-card p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Admission Section */
+
+.admission-section {
+    background-color: #eaf1f8;
+    padding: 60px 0;
+}
+
+.admission-section h2 {
+    color: #15365b;
+    font-weight: bold;
+}
+
+.admission-section p {
+    color: #666;
+}
+
+/* Form Container */
+
+.form-container {
+    background-color: white;
+    max-width: 550px;
+    margin: auto;
+    padding: 30px;
+
+    border-radius: 8px;
+
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Form Labels */
+
+.form-label {
+    font-weight: bold;
+    color: #15365b;
+    font-size: 14px;
+}
+
+/* Input Fields */
+
+.form-control,
+.form-select {
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* Submit Button */
+
+.submit-btn {
+    background-color: #15365b;
+    color: white;
+    font-weight: bold;
+    padding: 12px;
+}
+
+.submit-btn:hover {
+    background-color: #0d2745;
+    color: white;
+}
+
+
+/* Footer Section */
+
+.footer {
+    background-color: #15365b;
+    color: white;
+    padding: 25px 0;
+    text-align: center;
+}
+
+.footer h5 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.footer p {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #e0e6ed;
+}
+
+.footer hr {
+    border: none;
+    border-top: 1px solid #536b85;
+    margin: 18px 0;
+}
+
+.footer .copyright {
+    margin-bottom: 0;
+    padding-top: 2px;
+}
