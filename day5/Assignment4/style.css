@@ -1,0 +1,480 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    background-color: #15365b !important;
+}
+
+.navbar-brand {
+    font-size: 22px;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 15px;
+}
+
+.nav-link:hover {
+    color: orange !important;
+}
+
+
+
+.hero {
+    height: 700px;
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.65),
+        rgba(0, 0, 0, 0.65)),
+        url("image/img.webp");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 700px;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.hero .btn {
+    padding: 12px 25px;
+    font-weight: bold;
+}
+
+
+
+.courses-section {
+    padding: 60px 0;
+    background-color: #f4f7fc;
+}
+
+.courses-section h2 {
+    color: #15365b;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.courses-section p {
+    color: #666;
+}
+
+.course-card {
+    border: none;
+    border-bottom: 4px solid #ffc107;
+    border-radius: 8px;
+
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+
+    height: 100%;
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.course-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.course-card h5 {
+    color: #15365b;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.course-card p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+
+.admission-section {
+    background-color: #eaf1f8;
+    padding: 60px 0;
+}
+
+.admission-section h2 {
+    color: #15365b;
+    font-weight: bold;
+}
+
+.admission-section p {
+    color: #666;
+}
+
+
+
+.form-container {
+    background-color: white;
+    max-width: 550px;
+    margin: auto;
+    padding: 30px;
+
+    border-radius: 8px;
+
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+
+.form-label {
+    font-weight: bold;
+    color: #15365b;
+    font-size: 14px;
+}
+
+
+
+.form-control,
+.form-select {
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+
+
+.submit-btn {
+    background-color: #15365b;
+    color: white;
+    font-weight: bold;
+    padding: 12px;
+}
+
+.submit-btn:hover {
+    background-color: #0d2745;
+    color: white;
+}
+
+
+
+
+.footer {
+    background-color: #15365b;
+    color: white;
+    padding: 25px 0;
+    text-align: center;
+}
+
+.footer h5 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.footer p {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #e0e6ed;
+}
+
+.footer hr {
+    border: none;
+    border-top: 1px solid #536b85;
+    margin: 18px 0;
+}
+
+.footer .copyright {
+    margin-bottom: 0;
+    padding-top: 2px;
+}
+
+.about-hero {
+    background: linear-gradient(135deg, #1b3680, #252b85);
+    color: white;
+    padding: 75px 20px;
+}
+
+.about-subtitle {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #cbd5e1;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.about-hero h1 {
+    font-size: 38px;
+    font-weight: bold;
+    max-width: 650px;
+    margin: 0 auto 15px;
+    line-height: 1.25;
+}
+
+.about-hero p {
+    font-size: 15px;
+    color: #e2e8f0;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.stats-bar {
+    background-color: white;
+    padding: 35px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.stat-icon {
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+.stats-bar h3 {
+    color: #15365b;
+    font-weight: bold;
+    font-size: 26px;
+    margin-bottom: 4px;
+}
+
+.stats-bar p {
+    color: #6b7280;
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+.mission-card {
+    background-color: #eef5fc;
+    border-radius: 12px;
+    padding: 28px;
+}
+
+.vision-card {
+    background-color: #f0effc;
+    border-radius: 12px;
+    padding: 28px;
+}
+
+.mission-card h5,
+.vision-card h5 {
+    color: #15365b;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.mission-card p,
+.vision-card p {
+    color: #555;
+    font-size: 14.5px;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+.section-heading {
+    color: #15365b;
+    font-weight: bold;
+    border-left: 4px solid #1d4ed8;
+    padding-left: 12px;
+    margin-bottom: 20px;
+}
+
+.info-box {
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 28px;
+    color: #555;
+    font-size: 14.5px;
+    line-height: 1.75;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.diff-card {
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    transition: 0.3s;
+}
+
+.diff-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.diff-icon {
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.diff-card h6 {
+    color: #15365b;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.diff-card p {
+    color: #666;
+    font-size: 13.5px;
+    line-height: 1.55;
+    margin-bottom: 0;
+}
+
+
+.contact-hero {
+    background: linear-gradient(135deg, #1b3680, #252b85);
+    color: white;
+    padding: 75px 20px;
+}
+
+.contact-hero h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.contact-hero h1 span {
+    color: #93c5fd;
+}
+
+.contact-hero p {
+    font-size: 15px;
+    color: #e2e8f0;
+    max-width: 560px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.contact-info-card {
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.contact-icon-box {
+    background-color: #eff6ff;
+    color: #1d4ed8;
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.contact-label {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #9ca3af;
+    display: block;
+    margin-bottom: 3px;
+}
+
+.contact-value {
+    color: #15365b;
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 3px;
+}
+
+.contact-subtext {
+    color: #6b7280;
+    font-size: 12.5px;
+    display: block;
+}
+
+.office-hours-card {
+    background: linear-gradient(135deg, #1d4ed8, #3730a3);
+    color: white;
+    border-radius: 14px;
+    padding: 26px;
+    box-shadow: 0 4px 14px rgba(29, 78, 216, 0.2);
+}
+
+.office-hours-card h5 {
+    font-weight: bold;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.hours-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 12px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    font-size: 14px;
+}
+
+.contact-form-card {
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 32px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+}
+
+.contact-form-card h4 {
+    color: #15365b;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.form-subtitle {
+    color: #6b7280;
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+.send-msg-btn {
+    background-color: #1d4ed8;
+    border: none;
+    padding: 12px;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.send-msg-btn:hover {
+    background-color: #1e40af;
+}
+
+.privacy-note {
+    font-size: 12px;
+    color: #9ca3af;
+}
