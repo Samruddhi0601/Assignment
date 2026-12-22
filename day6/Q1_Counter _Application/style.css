@@ -1,0 +1,262 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Full Webpage Background */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:#d4e3f9;
+    min-height: 100vh;
+    padding: 50px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Container */
+.main-container {
+    width: 100%;
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 25px 35px 40px;
+    background: transparent;
+}
+
+/* Main Counter Card */
+.counter-card {
+    width: 100%;
+    background-color: #ffffff;
+    border: 2px solid #dce7f5;
+    border-radius: 22px;
+    padding: 40px 35px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Heading */
+.heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+    font-size: 42px;
+    font-weight: bold;
+    color: #080808;
+    margin-bottom: 45px;
+}
+
+/* Calculator Icon */
+.calculator-icon {
+    font-size: 52px;
+    color: #1769d2;
+    font-weight: bold;
+}
+
+/* Counter Display */
+.counter-display {
+    width: 100%;
+    height: 165px;
+    background-color: #ededf0;
+    border-radius: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-bottom: 38px;
+}
+
+/* Counter Number */
+.counter-display h1 {
+    font-size: 100px;
+    font-weight: bold;
+    color: black;
+    margin: 0;
+}
+
+/* Buttons Container */
+.button-group {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 22px;
+}
+
+/* Common Button Styling */
+.button-group button {
+    height: 78px;
+    border-radius: 14px;
+    border: none;
+
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button Symbols */
+.button-group button span {
+    font-size: 32px;
+    margin-right: 10px;
+    vertical-align: -2px;
+}
+
+/* Decrement Button */
+.decrement-btn {
+    flex: 1.15;
+    background-color: #d92318;
+    border: 2px solid #bd2119 !important;
+}
+
+.decrement-btn:hover {
+    background-color: #b91c13;
+}
+
+/* Increment Button */
+.increment-btn {
+    flex: 1.15;
+    background-color: #218b36;
+    border: 2px solid #18742b !important;
+}
+
+.increment-btn:hover {
+    background-color: #176e29;
+}
+
+/* Reset Button */
+.reset-btn {
+    flex: 0.85;
+    background-color: #686d6c;
+    border: 2px solid #555a59 !important;
+}
+
+.reset-btn:hover {
+    background-color: #505453;
+}
+
+/* Bottom Cards Container */
+.bottom-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 65px;
+}
+
+/* Individual Cards */
+.value-card {
+    flex: 1;
+    min-width: 0;
+    height: 165px;
+
+    background-color: #ffffff;
+    border: 2px solid #dce3ed;
+    border-radius: 18px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.value-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Card Numbers */
+.value-card h2 {
+    font-size: 65px;
+    font-weight: bold;
+    margin: 0 0 8px 0;
+}
+
+/* Card Text */
+.value-card p {
+    font-size: 20px;
+    color: #111111;
+    margin: 0;
+    text-align: center;
+}
+
+/* Positive Number */
+#positiveValue {
+    color: #087b26;
+}
+
+/* Negative Number */
+#negativeValue {
+    color: #c51919;
+}
+
+/* Zero Number */
+#zeroValue {
+    color: #000000;
+}
+
+/* Responsive Design */
+@media (max-width: 650px) {
+
+    body {
+        padding: 20px 10px;
+    }
+
+    .main-container {
+        padding: 10px;
+    }
+
+    .counter-card {
+        padding: 25px 15px;
+    }
+
+    .heading {
+        font-size: 27px;
+        gap: 10px;
+    }
+
+    .calculator-icon {
+        font-size: 35px;
+    }
+
+    .counter-display {
+        height: 130px;
+    }
+
+    .counter-display h1 {
+        font-size: 70px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .button-group button {
+        width: 100%;
+        flex: none;
+        height: 60px;
+        font-size: 20px;
+    }
+
+    .bottom-cards {
+        gap: 10px;
+        margin-top: 30px;
+    }
+
+    .value-card {
+        height: 115px;
+    }
+
+    .value-card h2 {
+        font-size: 38px;
+    }
+
+    .value-card p {
+        font-size: 12px;
+    }
+}
